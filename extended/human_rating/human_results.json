@@ -1,0 +1,45 @@
+{
+ "n_pairs": 97,
+ "A~B": [
+  0.9948453608247423,
+  0.9893838240122579
+ ],
+ "A~coverEM": [
+  0.8969072164948454,
+  0.7952074316478412
+ ],
+ "B~coverEM": [
+  0.8917525773195877,
+  0.7850585628363407
+ ],
+ "llm_label_columns": [
+  "item",
+  "J1_X",
+  "J1_Y",
+  "J2_X",
+  "J2_Y",
+  "J3_X",
+  "J3_Y",
+  "MAJ_X",
+  "MAJ_Y"
+ ],
+ "A": {
+  "fixed": 56,
+  "broke": 3,
+  "before_correct": 30,
+  "after_correct": 83,
+  "coverEM_corrections_confirmed": "56/65"
+ },
+ "B": {
+  "fixed": 55,
+  "broke": 3,
+  "before_correct": 31,
+  "after_correct": 83,
+  "coverEM_corrections_confirmed": "55/65"
+ },
+ "both_agree_items": 96,
+ "consensus_fixed_broke(agreed items)": [
+  55,
+  3
+ ]
+}

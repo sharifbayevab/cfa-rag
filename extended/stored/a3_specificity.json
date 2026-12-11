@@ -1,0 +1,45 @@
+{
+ "openai-gpt-4.1-mini": {
+  "n": 177,
+  "own_earlier_label": "+0.938 [+0.912, +0.963] p=0.0005",
+  "consensus_5": "+0.880 [+0.840, +0.917] p=0.0005",
+  "own+consensus": "+0.967 [+0.943, +0.988] p=0.0005",
+  "own_answer_containment(fresh answer)": "+0.883 [+0.847, +0.919] p=0.0005",
+  "containment_then_own_label": "+0.929 [+0.896, +0.960] p=0.0005",
+  "single_donor": {
+   "openai-gpt-4.1-nano": "+0.722 [+0.678, +0.766] p=0.0005",
+   "openai-gpt-4o-mini": "+0.798 [+0.752, +0.841] p=0.0005",
+   "openai-gpt-4.1": "+0.793 [+0.754, +0.831] p=0.0005",
+   "gemini-gemini-3.5-flash-lite": "+0.770 [+0.730, +0.810] p=0.0005",
+   "ollama-qwen3-4b-instruct": "+0.620 [+0.571, +0.670] p=0.0005"
+  },
+  "own - mean single donor": "+0.197 [+0.166, +0.231] p=0.0005",
+  "own - consensus_5": "+0.058 [+0.016, +0.103] p=0.0050",
+  "(own+consensus) - consensus_5": "+0.088 [+0.051, +0.127] p=0.0005",
+  "own - containment": "+0.055 [+0.016, +0.094] p=0.0050",
+  "(containment then own) - containment": "+0.046 [+0.027, +0.069] p=0.0005",
+  "own - mean same-family single donor": "+0.167 [+0.131, +0.204] p=0.0005",
+  "own - mean other-family single donor": "+0.243 [+0.206, +0.280] p=0.0005"
+ },
+ "gemini-gemini-3.5-flash-lite": {
+  "n": 186,
+  "own_earlier_label": "+0.861 [+0.828, +0.894] p=0.0005",
+  "consensus_5": "+0.873 [+0.832, +0.913] p=0.0005",
+  "own+consensus": "+0.942 [+0.912, +0.970] p=0.0005",
+  "own_answer_containment(fresh answer)": "+0.870 [+0.830, +0.904] p=0.0005",
+  "containment_then_own_label": "+0.904 [+0.868, +0.937] p=0.0005",
+  "single_donor": {
+   "openai-gpt-4.1-nano": "+0.709 [+0.665, +0.753] p=0.0005",
+   "openai-gpt-4o-mini": "+0.780 [+0.734, +0.822] p=0.0005",
+   "openai-gpt-4.1-mini": "+0.792 [+0.748, +0.834] p=0.0005",
+   "openai-gpt-4.1": "+0.763 [+0.724, +0.802] p=0.0005",
+   "ollama-qwen3-4b-instruct": "+0.622 [+0.578, +0.665] p=0.0005"
+  },
+  "own - mean single donor": "+0.128 [+0.092, +0.163] p=0.0005",
+  "own - consensus_5": "-0.012 [-0.062, +0.037] p=0.6430",
+  "(own+consensus) - consensus_5": "+0.069 [+0.034, +0.104] p=0.0010",
+  "own - containment": "-0.009 [-0.049, +0.033] p=0.6780",
+  "(containment then own) - containment": "+0.034 [+0.018, +0.053] p=0.0005",
+  "own - mean other-family single donor": "+0.128 [+0.092, +0.163] p=0.0005"
+ }
+}

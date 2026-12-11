@@ -1,0 +1,11 @@
+{
+ "rsJudgeHarm": "5.7 [4.0, 7.4]",
+ "rsJudgeTone": "6.6 [4.6, 8.7]",
+ "rsJudgeTtwo": "5.6 [4.0, 7.2]",
+ "rsCtrlDiff": "63.8 [52.9, 74.2]",
+ "rsCtrlDiffC": "64.9 [53.8, 74.8]",
+ "rsCtrlOver": "6.7 [5.0, 8.4]",
+ "rsRetHarm": "4.8 [3.5, 6.2]",
+ "rsRetTone": "3.2 [2.1, 4.3]",
+ "rsRetTtwo": "5.0 [3.8, 6.3]"
+}

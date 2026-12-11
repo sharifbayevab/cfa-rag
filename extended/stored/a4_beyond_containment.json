@@ -1,0 +1,35 @@
+{
+ "openai-gpt-4.1-mini": {
+  "fresh_supporting_passages": 420,
+  "not_answer_bearing": "227 (54.0%)",
+  "not-bearing supporting flagged by own earlier label (recall)": "154/227 = 0.678",
+  "not-bearing supporting flagged by >=2 donors": "114/227 = 0.502",
+  "gold non-supporting non-bearing flagged by own (false alarm, correct questions)": "12/314 = 0.038",
+  "same, by >=2 donors": "110/314 = 0.350",
+  "bearing supporting flagged by own": "186/193 = 0.964",
+  "harm recurrence | full answer same in A and B": "73/102 = 0.716",
+  "harm recurrence | full answer differs": "11/50 = 0.220"
+ },
+ "gemini-gemini-3.5-flash-lite": {
+  "fresh_supporting_passages": 532,
+  "not_answer_bearing": "322 (60.5%)",
+  "not-bearing supporting flagged by own earlier label (recall)": "206/322 = 0.640",
+  "not-bearing supporting flagged by >=2 donors": "132/322 = 0.410",
+  "gold non-supporting non-bearing flagged by own (false alarm, correct questions)": "41/296 = 0.139",
+  "same, by >=2 donors": "91/296 = 0.307",
+  "bearing supporting flagged by own": "201/210 = 0.957",
+  "harm recurrence | full answer same in A and B": "52/95 = 0.547",
+  "harm recurrence | full answer differs": "22/125 = 0.176"
+ },
+ "hf-qwen3-4b": {
+  "fresh_supporting_passages": 316,
+  "not_answer_bearing": "200 (63.3%)",
+  "not-bearing supporting flagged by own earlier label (recall)": "140/200 = 0.700",
+  "not-bearing supporting flagged by >=2 donors": "77/200 = 0.385",
+  "gold non-supporting non-bearing flagged by own (false alarm, correct questions)": "27/174 = 0.155",
+  "same, by >=2 donors": "36/174 = 0.207",
+  "bearing supporting flagged by own": "102/116 = 0.879",
+  "harm recurrence | full answer same in A and B": "35/72 = 0.486",
+  "harm recurrence | full answer differs": "3/85 = 0.035"
+ }
+}

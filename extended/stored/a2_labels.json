@@ -1,0 +1,80 @@
+{
+ "judge_equiv": {
+  "changed_pairs": 150,
+  "by_role": {
+   "supporting": 25,
+   "brittle_wrong": 102,
+   "harmful": 13,
+   "brittle_correct": 10
+  },
+  "judge_equivalent_by_role": {
+   "brittle_wrong": 20,
+   "brittle_correct": 8,
+   "harmful": 2,
+   "supporting": 2
+  },
+  "share_equiv": {
+   "supporting": "2/25",
+   "brittle_wrong": "20/102",
+   "harmful": "2/13",
+   "brittle_correct": "8/10"
+  },
+  "yes_no_pairs": {
+   "('brittle_wrong', 'judge_diff')": 17,
+   "('supporting', 'judge_diff')": 8,
+   "('harmful', 'judge_diff')": 1,
+   "('brittle_wrong', 'judge_same')": 7
+  }
+ },
+ "coverEM_edge_signed_grid": {
+  "n": 38670,
+  "cover1": 19912,
+  "gold_yesno": 2046,
+  "cover1_long_pred": 48,
+  "cover1_with_negation_or_alternative_word": 19,
+  "gold_yesno_cover1_not_leading": 1
+ },
+ "own_vs_consensus": {
+  "openai-gpt-4.1-mini": {
+   "n_eligible": 177,
+   "own_old_flip": "0.938 [0.912, 0.963]",
+   "own_old_sup": "0.948 [0.926, 0.970]",
+   "transfer_flip": "0.880 [0.840, 0.917]",
+   "transfer_sup": "0.950 [0.926, 0.970]",
+   "one_donor_mean": "0.740 [0.714, 0.767]",
+   "own+transfer": "0.967 [0.943, 0.988]",
+   "transfer-own_old": "-0.058 [-0.103, -0.016]",
+   "transfer(5 donors)-single donor avg": "0.139 [0.113, 0.164]",
+   "old_vs_fresh_label_agreement": 0.9076252723311546,
+   "gold_all_tied_share_own": 0.096045197740113,
+   "gold_all_tied_share_transfer": 0.07344632768361582
+  },
+  "gemini-gemini-3.5-flash-lite": {
+   "n_eligible": 186,
+   "own_old_flip": "0.861 [0.828, 0.894]",
+   "own_old_sup": "0.889 [0.859, 0.918]",
+   "transfer_flip": "0.873 [0.832, 0.913]",
+   "transfer_sup": "0.913 [0.881, 0.942]",
+   "one_donor_mean": "0.733 [0.707, 0.759]",
+   "own+transfer": "0.942 [0.912, 0.970]",
+   "transfer-own_old": "0.012 [-0.037, 0.062]",
+   "transfer(5 donors)-single donor avg": "0.140 [0.112, 0.168]",
+   "old_vs_fresh_label_agreement": 0.83679012345679,
+   "gold_all_tied_share_own": 0.22043010752688172,
+   "gold_all_tied_share_transfer": 0.053763440860215055
+  }
+ },
+ "open_corpus_lite_gpt41mini": {
+  "q": 450,
+  "correct_full": 207.0,
+  "pool": 4500,
+  "gold_in_pool": 870,
+  "q_any_gold": 442,
+  "changed": 979,
+  "supporting": 231,
+  "harmful": 95,
+  "harmful_gold": 27,
+  "supporting_gold": 154,
+  "q_with_harm": 39
+ }
+}

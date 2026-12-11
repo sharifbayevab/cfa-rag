@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "questions": 41,
+  "full_same_A_C": 25,
+  "full_cover_same": 29,
+  "C_full_wrong": 29,
+  "selected_harm_recurs": 18,
+  "harm_A": 170,
+  "harm_A_recur": 62,
+  "harm_A_given_C_wrong": 84,
+  "harm_A_recur_given_C_wrong": 62,
+  "change_A": 245,
+  "change_A_recur": 140,
+  "passages": 640,
+  "change_C": 240,
+  "label_agree_change": 435
+ },
+ "role_A_to_role_C": {
+  "brittle->brittle": 43,
+  "brittle->harmful": 3,
+  "brittle->inert": 23,
+  "brittle->supporting": 6,
+  "harmful->brittle": 5,
+  "harmful->harmful": 62,
+  "harmful->inert": 82,
+  "harmful->supporting": 21,
+  "inert->brittle": 27,
+  "inert->harmful": 19,
+  "inert->inert": 295,
+  "inert->supporting": 54
+ }
+}

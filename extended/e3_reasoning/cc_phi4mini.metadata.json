@@ -1,0 +1,19 @@
+{
+ "model": "microsoft/Phi-4-mini-instruct",
+ "model_commit": "cfbefacb99257ffa30c83adab238a50856ac3083",
+ "device": "cuda",
+ "torch": "2.14.0+cu130",
+ "transformers": "5.17.0",
+ "dtype": "torch.bfloat16",
+ "seed": 0,
+ "batch_size": 8,
+ "max_new_tokens": 48,
+ "num_masks": 32,
+ "budgets": [
+  256,
+  512,
+  768
+ ],
+ "finished_unix": 1796990419.950785,
+ "pools_sha256": "d4cc13a63e61d06579447fc579b6649ca773bb47254091aedab5098820085d1c"
+}

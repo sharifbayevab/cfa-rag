@@ -1,0 +1,7 @@
+63fdef03846c8ed4779a94aed7a769c9efd07c0caea86aea6c18c678e712f224  bm25_top100.jsonl
+eb8e0c0ced484aebf7ff0295a9170c419a8f5560b09cbe6c92de1437b42362c9  run.bm25.top100.txt
+bf6be91b49b13987f598341f9f9172a4ceb512bb13b0f1ca4e692cf728b9ab15  topics.tsv
+c39b020c855a2b5c25ffef3abe4a3b6f9b829ad7dbc14ec3d163d34d7c53ea8d  psgs_w100.tsv.gz
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)

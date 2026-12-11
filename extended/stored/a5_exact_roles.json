@@ -1,0 +1,44 @@
+{
+ "GPT-4.1-mini": {
+  "changed_passages": 1191,
+  "supporting_share": 0.353,
+  "harmful_share": 0.132,
+  "brittle_share": 0.516,
+  "mean_transferred_score_by_role": {
+   "sup": 0.519,
+   "harm": 0.32,
+   "brit": 0.38,
+   "inert": 0.155
+  },
+  "mean_changed_per_question": 2.65,
+  "questions_with_no_changed_passage": 88
+ },
+ "Gemini-3.5-flash-lite": {
+  "changed_passages": 1724,
+  "supporting_share": 0.309,
+  "harmful_share": 0.154,
+  "brittle_share": 0.537,
+  "mean_transferred_score_by_role": {
+   "sup": 0.482,
+   "harm": 0.214,
+   "brit": 0.308,
+   "inert": 0.146
+  },
+  "mean_changed_per_question": 3.83,
+  "questions_with_no_changed_passage": 58
+ },
+ "Qwen3-4B (HF)": {
+  "changed_passages": 1306,
+  "supporting_share": 0.242,
+  "harmful_share": 0.118,
+  "brittle_share": 0.64,
+  "mean_transferred_score_by_role": {
+   "sup": 0.446,
+   "harm": 0.162,
+   "brit": 0.361,
+   "inert": 0.161
+  },
+  "mean_changed_per_question": 2.9,
+  "questions_with_no_changed_passage": 71
+ }
+}

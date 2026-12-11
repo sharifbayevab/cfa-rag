@@ -41,7 +41,7 @@ changed passage selections or budgets, and deviations from the 32-mask
 ContextCite protocol. It writes the complete JSON analysis, paired bootstrap
 contrasts, LaTeX table rows, and manuscript macros.
 
-`REVISION_PROTOCOL.md` freezes the compact reviewer-response experiments.
+`REVISION_PROTOCOL.md` freezes the compact follow-up experiments.
 `run_intervention_controls.py` compares deletion against an exact
 token-position-preserving mask and jointly intervenes on the annotated support
 set. `analyze_semantic_labels.py` repeats the label analysis with a pinned BGE

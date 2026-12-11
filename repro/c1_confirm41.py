@@ -1,6 +1,6 @@
 """C1 confirmatory run, Amendment 4: GPT-4.1 as the second independent confirmatory reader.
 
-Pre-registered in review/COMMENT1_CONFIRM_PROTOCOL_RU.md, Amendment 4 (hashed before any GPT-4.1 call).
+Added to the author-maintained protocol after the GPT-4o-mini result and before any GPT-4.1 call.
 Only the contexts needed by T1/T2 are generated (full, HARM, CONT, RAND-M on questions where HARM or
 CONT fires), questions in a seeded random order, spend guard at $1.30 from API usage.
 

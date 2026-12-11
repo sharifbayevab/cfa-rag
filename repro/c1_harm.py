@@ -1,6 +1,6 @@
-"""C1 (reviewer Comment 1): what deletion labels do that answer containment cannot.
+"""C1: what deletion labels do that answer containment cannot.
 
-Pre-registered in review/COMMENT1_PROTOCOL_RU.md (written before this script was run).
+Rules fixed in an author-maintained protocol written before this script was run.
 Offline, no generator calls.  Family of 7 tests (H1a,H1b,H2a,H2b,H2c,H3a,H3b), Holm.
 Pooled over the six readers of the signed grid; question-clustered, dataset-stratified
 bootstrap (B=2000, seed 0).  Output: outputs/c1_harm.json

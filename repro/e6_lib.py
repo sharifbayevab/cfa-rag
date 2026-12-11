@@ -1,6 +1,6 @@
 """Round-2 helpers (E6-E9): answer-containment features and shared ranking definitions.
 
-Containment (reviewer's `anscont`): the normalized answer string, padded with
+Containment (`anscont`): the normalized answer string, padded with
 spaces, is a substring of the normalized passage (title + text), using
 cfa_lib.normalize.  Variants differ only in whose answer is used:
   own    - the target reader's own full-context answer (1 reader call)

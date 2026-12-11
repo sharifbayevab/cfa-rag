@@ -1,7 +1,7 @@
-"""C1 confirmatory run (reviewer Comment 1): own harm labels from run A, outcome on a fresh run B.
+"""C1 confirmatory run: own harm labels from run A, outcome on a fresh run B.
 
-Pre-registered in review/COMMENT1_CONFIRM_PROTOCOL_RU.md (incl. Amendment 1), written and hashed
-before any generation.  Two tests (Holm): T1 HARM - CONT, T2 HARM - RAND-M.
+Rules fixed in an author-maintained protocol (not independently registered) before any
+generation; its SHA-256 is stored in the output.  Two tests (Holm): T1 HARM - CONT, T2 HARM - RAND-M.
 Readers (after Amendments 1-3): GPT-4o-mini (run A = signed grid, 450 q), Gemini-3.1-flash-lite (run A generated here, 300 q).
 Prompt/decoding: e4_second_reader.prompt, temperature 0, 48 tokens (e7_reprobe conventions).
 
